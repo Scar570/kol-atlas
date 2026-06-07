@@ -1,0 +1,89 @@
+[
+  {
+    "name": "Dennis J. Slamon",
+    "affiliation": {
+      "value": "University of California, Los Angeles",
+      "confidence": 0.8
+    },
+    "h_index": {
+      "value": 126,
+      "confidence": 1.0
+    },
+    "citation_count": {
+      "value": 100920,
+      "confidence": 1.0
+    },
+    "publication_count": {
+      "value": 991,
+      "confidence": 1.0
+    },
+    "research_areas": {
+      "value": [
+        "HER2/EGFR in Cancer Research",
+        "Advanced Breast Cancer Therapies",
+        "Monoclonal and Polyclonal Antibodies Research",
+        "Breast Cancer Treatment Studies",
+        "Cancer Treatment and Pharmacology"
+      ],
+      "confidence": 1.0
+    }
+  },
+  {
+    "name": "José Baselga",
+    "affiliation": {
+      "value": "Unknown",
+      "confidence": 0.4
+    },
+    "h_index": {
+      "value": 144,
+      "confidence": 1.0
+    },
+    "citation_count": {
+      "value": 118822,
+      "confidence": 1.0
+    },
+    "publication_count": {
+      "value": 1385,
+      "confidence": 1.0
+    },
+    "research_areas": {
+      "value": [
+        "HER2/EGFR in Cancer Research",
+        "PI3K/AKT/mTOR signaling in cancer",
+        "Advanced Breast Cancer Therapies",
+        "Cancer Treatment and Pharmacology",
+        "Lung Cancer Treatments and Mutations"
+      ],
+      "confidence": 1.0
+    }
+  },
+  {
+    "name": "Eric P. Winer",
+    "affiliation": {
+      "value": "Yale Cancer Center",
+      "confidence": 0.8
+    },
+    "h_index": {
+      "value": 171,
+      "confidence": 1.0
+    },
+    "citation_count": {
+      "value": 130443,
+      "confidence": 1.0
+    },
+    "publication_count": {
+      "value": 1623,
+      "confidence": 1.0
+    },
+    "research_areas": {
+      "value": [
+        "Breast Cancer Treatment Studies",
+        "Advanced Breast Cancer Therapies",
+        "Cancer Treatment and Pharmacology",
+        "HER2/EGFR in Cancer Research",
+        "Cancer Genomics and Diagnostics"
+      ],
+      "confidence": 1.0
+    }
+  }
+]

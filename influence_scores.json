@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 1,
+    "name": "Eric P. Winer",
+    "h_index": 171,
+    "citation_count": 130443,
+    "publication_count": 1623,
+    "recent_activity": 542,
+    "influence_score": 0.956
+  },
+  {
+    "rank": 2,
+    "name": "Jos\u00e9 Baselga",
+    "h_index": 144,
+    "citation_count": 118822,
+    "publication_count": 1385,
+    "recent_activity": 613,
+    "influence_score": 0.567
+  },
+  {
+    "rank": 3,
+    "name": "Dennis J. Slamon",
+    "h_index": 126,
+    "citation_count": 100920,
+    "publication_count": 991,
+    "recent_activity": 453,
+    "influence_score": 0.0
+  }
+]
